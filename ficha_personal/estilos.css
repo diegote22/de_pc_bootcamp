@@ -1,0 +1,23 @@
+/* Estilos para el cuerpo de la página */
+body {
+    background-color: #f0f2f5; /* Un color de fondo suave */
+}
+
+/* Estilo para la tarjeta/contenedor del formulario */
+.ficha-personal-card {
+    background-color: #ffffff; /* Fondo blanco para el formulario */
+    padding: 30px;
+    border-radius: 10px; /* Bordes redondeados */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Una sombra sutil para darle profundidad */
+    max-width: 600px; /* Ancho máximo para que no se estire demasiado en pantallas grandes */
+    margin: auto; /* Centrar la tarjeta */
+}
+
+/* Estilo para el círculo de la imagen de previsualización */
+.img-preview {
+    width: 150px;       /* Ancho fijo */
+    height: 150px;      /* Alto fijo */
+    border-radius: 50%; /* Esto es lo que lo hace un círculo perfecto */
+    object-fit: cover;  /* Asegura que la imagen cubra el círculo sin deformarse */
+    border: 4px solid #dddddd; /* Un borde gris claro */
+}
